@@ -1,0 +1,138 @@
+{
+  "arquivo": "demo.avi",
+  "fps": 12.0,
+  "largura": 960,
+  "altura": 540,
+  "quadros_decodificados": 288,
+  "duracao_aproximada_s": 24.0,
+  "intervalo_real_s": 1.0,
+  "limiar": 0.15,
+  "amostras": 24,
+  "mudancas": 3,
+  "registros": [
+    {
+      "segundos": 0.0,
+      "diferenca": null,
+      "mudanca_candidata": false,
+      "imagem": "quadro_000000.jpg"
+    },
+    {
+      "segundos": 1.0,
+      "diferenca": 0.00022712418300653594,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 2.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 3.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 4.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 5.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 6.0,
+      "diferenca": 0.794761165577342,
+      "mudanca_candidata": true,
+      "imagem": "quadro_000072.jpg"
+    },
+    {
+      "segundos": 7.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 8.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 9.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 10.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 11.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 12.0,
+      "diferenca": 0.6998003812636167,
+      "mudanca_candidata": true,
+      "imagem": "quadro_000144.jpg"
+    },
+    {
+      "segundos": 13.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 14.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 15.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 16.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 17.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 18.0,
+      "diferenca": 0.7056802832244009,
+      "mudanca_candidata": true,
+      "imagem": "quadro_000216.jpg"
+    },
+    {
+      "segundos": 19.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 20.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 21.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 22.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    },
+    {
+      "segundos": 23.0,
+      "diferenca": 0.0,
+      "mudanca_candidata": false
+    }
+  ]
+}
