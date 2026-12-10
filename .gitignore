@@ -22,3 +22,6 @@ data/audio/teste/
 work-etapa2/
 outputs/.*
 outputs/*.inspect.ndjson
+
+# Roteiro privado de falas da etapa 3
+Falas-DebtRadar-etapa3.pdf
