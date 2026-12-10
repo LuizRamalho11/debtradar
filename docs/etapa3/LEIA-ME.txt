@@ -1,0 +1,12 @@
+DebtRadar etapa 3
+Na pasta extraída:
+  python -m pip install -r requirements-video.txt
+  python video_main.py --help
+  python video_main.py --file data/video/demo.avi --output resultado-ao-vivo
+Use python3 no Mac se necessário. Para repetir, escolha outra pasta de saída.
+A demo é uma miniaula autoral sem áudio. Para recriá-la, execute python data/video/make_demo.py.
+O detector compara amostras em cinza e marca diferenças acima do limiar.
+O JSON usa tempo e duração aproximados a partir do FPS nominal. Em vídeo com FPS variável, eles podem divergir da linha do tempo real.
+Resultados esperados da demo: 3 transições (6, 12 e 18 s), 4 JPEGs.
+Os resultados do ensaio estão em data/video/resultados/. Os slides e as falas estão em outputs/.
+OpenCV: https://docs.opencv.org/
